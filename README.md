@@ -1,6 +1,8 @@
 # PDF Text Extractor Workflow
 
-An n8n sub-workflow that extracts the text of a PDF with the Mathpix API and caches the result in PostgreSQL, keyed by the file's SHA-256 hash, so the same file is never sent to Mathpix twice. It is called by [conversational-doc-agent](https://github.com/Javier-Briceno/conversational-doc-agent).
+An n8n sub-workflow that extracts the text of a PDF with the Mathpix API and caches the result in PostgreSQL, keyed by the file's SHA-256 hash. It is called by [conversational-doc-agent](https://github.com/Javier-Briceno/conversational-doc-agent).
+
+A cache hit returns the stored text without contacting Mathpix. Two requests for the same PDF can both miss the cache and send it to Mathpix before either saves the result.
 
 ![Workflow overview](screenshots/workflow_overview.png)
 
@@ -45,4 +47,11 @@ CREATE INDEX idx_file_hash ON pdf_extracted_text_cache(file_hash);
 ## Limits
 
 - The workflow waits a fixed time before downloading the result. It does not check whether Mathpix has finished, so a long PDF can come back incomplete.
-- There are no automated tests.
+
+## Tests
+
+Run `node --test` from the repository root with Node.js 22. No dependencies are required.
+
+## License
+
+[MIT](LICENSE)
