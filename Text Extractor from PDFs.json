@@ -39,13 +39,7 @@
         128
       ],
       "id": "3aa1f314-08b8-41fa-9a10-e18098b22ada",
-      "name": "Upload file",
-      "credentials": {
-        "googleDriveOAuth2Api": {
-          "id": "UH0gq2Fjk0wxEwgo",
-          "name": "Google Drive account"
-        }
-      }
+      "name": "Upload file"
     },
     {
       "parameters": {
@@ -78,17 +72,7 @@
         128
       ],
       "id": "2356bca1-d324-4e7d-80cb-7fe71fdbfaca",
-      "name": "Connect to Mathpix",
-      "credentials": {
-        "httpHeaderAuth": {
-          "id": "lJg8RtYDBCEkuBx2",
-          "name": "Header Auth Mathpix 1"
-        },
-        "httpCustomAuth": {
-          "id": "zPMcBfMg8PKVoa1O",
-          "name": "MathPix Header Auth"
-        }
-      }
+      "name": "Connect to Mathpix"
     },
     {
       "parameters": {
@@ -113,17 +97,7 @@
         128
       ],
       "id": "28924ac4-5e6f-42e9-b68f-2533e663437f",
-      "name": "Download Mathpix Result",
-      "credentials": {
-        "httpHeaderAuth": {
-          "id": "lJg8RtYDBCEkuBx2",
-          "name": "Header Auth Mathpix 1"
-        },
-        "httpCustomAuth": {
-          "id": "zPMcBfMg8PKVoa1O",
-          "name": "MathPix Header Auth"
-        }
-      }
+      "name": "Download Mathpix Result"
     },
     {
       "parameters": {},
@@ -275,13 +249,7 @@
         128
       ],
       "id": "09d5a6c6-e033-44d3-82b2-37a7ba96ec48",
-      "name": "Insert rows in a table",
-      "credentials": {
-        "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
-          "name": "Postgres account"
-        }
-      }
+      "name": "Insert rows in a table"
     },
     {
       "parameters": {
@@ -298,13 +266,7 @@
         32
       ],
       "id": "203db531-6af0-4bda-b078-d752987a2fde",
-      "name": "Search File Name",
-      "credentials": {
-        "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
-          "name": "Postgres account"
-        }
-      }
+      "name": "Search File Name"
     },
     {
       "parameters": {
@@ -355,13 +317,7 @@
         -64
       ],
       "id": "64e73511-b38d-4906-a98f-c5164ad7d764",
-      "name": "Retrieve File From DB",
-      "credentials": {
-        "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
-          "name": "Postgres account"
-        }
-      }
+      "name": "Retrieve File From DB"
     },
     {
       "parameters": {
