@@ -46,6 +46,7 @@ CREATE INDEX idx_file_hash ON pdf_extracted_text_cache(file_hash);
 
 ## Limits
 
+- This version was never run from start to finish. It imports into n8n 2.4.7, and the tests only check the workflow file. The screenshots are from February 2026.
 - The workflow waits a fixed time before downloading the result. It does not check whether Mathpix has finished, so a long PDF can come back incomplete.
 
 ## Tests
